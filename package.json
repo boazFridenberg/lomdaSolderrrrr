@@ -10,6 +10,8 @@
         "preview": "vite preview"
     },
     "dependencies": {
+        "@netlify/functions": "^5.1.2",
+        "@netlify/neon": "^0.1.2",
         "framer-motion": "^12.30.0",
         "lucide-react": "^0.563.0",
         "mongodb": "^7.1.0",
